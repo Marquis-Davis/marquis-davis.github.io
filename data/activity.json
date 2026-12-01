@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-01T02:13:22.6958037Z",
+  "generatedAtUtc": "2026-12-01T11:53:59.2574328Z",
   "items": [
     {
       "id": "defender",
@@ -13,9 +13,9 @@
       "id": "deployment",
       "label": "Portfolio deployment succeeded",
       "detail": "GitHub Pages • main",
-      "timestamp": "2026-11-30T10:01:24Z",
+      "timestamp": "2026-12-01T07:50:10Z",
       "status": "healthy",
-      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/actions/runs/46395887479"
+      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/actions/runs/46601550580"
     },
     {
       "id": "driver-bios",
@@ -37,10 +37,10 @@
     {
       "id": "commit",
       "label": "Latest GitHub commit",
-      "detail": "Fix same-month event date range formatting",
-      "timestamp": "2026-11-28T13:12:01.0000000+00:00",
+      "detail": "Refresh AI radar market prices",
+      "timestamp": "2026-12-01T07:49:29Z",
       "status": "info",
-      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/commit/caebf10d2e89f63b35814e7bf7c50007e83c8666"
+      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/commit/14d94f37a1452803072ec286c3d4dcc71d0aefc1"
     }
   ]
 }
