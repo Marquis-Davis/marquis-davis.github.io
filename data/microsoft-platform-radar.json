@@ -1,9 +1,9 @@
 {
-  "generatedAtUtc": "2026-11-30T08:46:50.9309448Z",
+  "generatedAtUtc": "2026-12-01T02:46:37.5837158Z",
   "items": [
     {
       "product": "Windows",
-      "date": "November 2026",
+      "date": "December 2026",
       "title": "Latest Windows release health and servicing signals",
       "status": "Release Health",
       "summary": "Microsoft Windows Release Health has been refreshed with current servicing milestones, known issues, resolved issues, and safeguards.",
@@ -21,7 +21,7 @@
     },
     {
       "product": "Windows Autopilot",
-      "date": "November 2026",
+      "date": "December 2026",
       "title": "Latest Windows Autopilot provisioning signals",
       "status": "Watchlist",
       "summary": "Microsoft Autopilot documentation has been refreshed for provisioning and device-preparation changes.",
@@ -30,7 +30,7 @@
     },
     {
       "product": "Configuration Manager",
-      "date": "November 2026",
+      "date": "December 2026",
       "title": "Latest Configuration Manager current-branch signals",
       "status": "Current Branch",
       "summary": "Microsoft ConfigMgr release documentation has been refreshed for current-branch changes, fixes, and dependency updates.",
@@ -39,7 +39,7 @@
     },
     {
       "product": "Defender",
-      "date": "November 2026",
+      "date": "December 2026",
       "title": "Defender Antivirus platform 4.18.26100.4 tracked",
       "status": "Release Tracking",
       "summary": "Microsoft's Defender release notes have been refreshed with current Endpoint and Antivirus platform, engine, and security intelligence information.",
@@ -48,7 +48,7 @@
     },
     {
       "product": "Windows 365",
-      "date": "November 2026",
+      "date": "December 2026",
       "title": "Latest Windows 365 platform signals",
       "status": "Watchlist",
       "summary": "Microsoft Windows 365 documentation has been refreshed for Cloud PC provisioning, management, and platform changes.",
