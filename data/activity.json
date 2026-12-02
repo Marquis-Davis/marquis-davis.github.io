@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-02T10:12:00.3545545Z",
+  "generatedAtUtc": "2026-12-02T21:36:54.6713826Z",
   "items": [
     {
       "id": "defender",
@@ -37,10 +37,10 @@
     {
       "id": "commit",
       "label": "Latest GitHub commit",
-      "detail": "Refresh Microsoft Platform Radar [skip ci]",
-      "timestamp": "2026-12-02T03:12:28Z",
+      "detail": "Fix same-month event date range formatting",
+      "timestamp": "2026-11-28T13:12:01.0000000+00:00",
       "status": "info",
-      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/commit/29140a8bda6a41f648ba2c4b9cd778027040a767"
+      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/commit/caebf10d2e89f63b35814e7bf7c50007e83c8666"
     }
   ]
 }
