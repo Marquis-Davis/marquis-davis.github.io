@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-12T11:25:32.7160796Z",
+  "generatedAtUtc": "2026-12-12T19:42:11.2049253Z",
   "items": [
     {
       "id": "defender",
@@ -37,10 +37,10 @@
     {
       "id": "commit",
       "label": "Latest GitHub commit",
-      "detail": "Refresh Microsoft Platform Radar [skip ci]",
-      "timestamp": "2026-12-12T09:48:40Z",
+      "detail": "Add AI platform engineering concept map",
+      "timestamp": "2026-09-19T09:45:12.0000000+00:00",
       "status": "info",
-      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/commit/d649df67a8b7a8e1cbbbabb0c2e913c7abd0cfaf"
+      "url": "https://github.com/Marquis-Davis/modern-endpoint-platform/commit/b07228313391f597a2543d98f7f24c2ccf914571"
     }
   ]
 }
