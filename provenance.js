@@ -20,3 +20,12 @@
 
     document.documentElement.dataset.mdPortfolioBuild = BUILD_ID;
 })();
+
+/* Load the shared portfolio language control on every page. */
+(() => {
+    if (document.querySelector('script[data-portfolio-language]')) return;
+    const script = document.createElement('script');
+    script.src = new URL('portfolio-language.js?v=20261214', document.currentScript.src).href;
+    script.dataset.portfolioLanguage = 'true';
+    document.head.appendChild(script);
+})();
