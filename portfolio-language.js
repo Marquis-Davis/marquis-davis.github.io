@@ -2,7 +2,7 @@
 (() => {
     'use strict';
     const header = document.querySelector('.site-header .nav-container');
-    if (!header || document.getElementById('portfolioLanguage')) return;
+    if (!header || header.dataset.languageReady === 'true') return;
     const logo = header.querySelector('.logo');
     if (!logo) return;
     const translations = {
@@ -510,20 +510,28 @@
     const style = document.createElement('style');
     style.textContent = '.portfolio-brand-row{display:flex;align-items:center;gap:12px;flex:0 0 auto}.portfolio-language{appearance:none;display:inline-flex;align-items:center;justify-content:center;min-height:34px;min-width:68px;padding:6px 10px;gap:5px;border:1px solid rgba(103,232,249,.35);border-radius:999px;background:rgba(96,165,250,.08);color:#67e8f9;font:750 11px/1.2 system-ui,sans-serif;cursor:pointer;white-space:nowrap}.portfolio-language:hover,.portfolio-language:focus-visible{background:rgba(103,232,249,.15);outline:2px solid #67e8f9;outline-offset:2px}.portfolio-language .selected{color:#f0f6fc}.portfolio-language-note{padding:9px 14px;text-align:center;color:#aab7c5;background:#101722;font:12px/1.4 system-ui,sans-serif}.portfolio-language-note[hidden]{display:none!important}@media(max-width:760px){.portfolio-brand-row{width:100%;justify-content:space-between}.portfolio-language{min-height:36px}}';
     document.head.appendChild(style);
-    const row = document.createElement('div');
-    row.className = 'portfolio-brand-row';
-    logo.before(row);
-    row.appendChild(logo);
-    const button = document.createElement('button');
+    header.dataset.languageReady = 'true';
+    let row = header.querySelector('.portfolio-brand-row');
+    if (!row) {
+        row = document.createElement('div');
+        row.className = 'portfolio-brand-row';
+        logo.before(row);
+        row.appendChild(logo);
+    }
+    let button = document.getElementById('portfolioLanguage');
+    if (!button) {
+        button = document.createElement('button');
+        button.id = 'portfolioLanguage';
+        button.className = 'portfolio-language';
+        row.appendChild(button);
+    }
     button.type = 'button';
-    button.id = 'portfolioLanguage';
-    button.className = 'portfolio-language';
     const en = document.createElement('span');
     en.textContent = 'EN';
     const es = document.createElement('span');
     es.textContent = 'ES';
-    button.append(en, ' / ', es);
-    row.appendChild(button);
+    button.replaceChildren(en, ' / ', es);
+    button.disabled = false;
     const note = document.createElement('div');
     note.className = 'portfolio-language-note';
     note.textContent = 'Algunos contenidos técnicos y datos dinámicos permanecen en inglés.';
