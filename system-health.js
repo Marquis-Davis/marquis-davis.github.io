@@ -138,9 +138,9 @@
         }
         const condition = (conditionEl.textContent || '').trim();
         const temp = (tempEl?.textContent || '').trim();
-        if (!condition || /loading/i.test(condition)) {
+        if (!condition || /loading|cargando/i.test(condition)) {
             setStatus('healthWeather', 'warn', 'Waiting', 'Current conditions are loading');
-        } else if (/unavailable/i.test(condition)) {
+        } else if (/unavailable|no disponible/i.test(condition)) {
             setStatus('healthWeather', 'error', 'Unavailable', 'Weather provider did not respond');
         } else {
             setStatus('healthWeather', 'healthy', 'Live', [temp, condition].filter(Boolean).join(' · '));
