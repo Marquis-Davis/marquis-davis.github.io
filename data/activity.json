@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-14T20:02:24.6539682Z",
+  "generatedAtUtc": "2026-12-14T20:07:52.2535809Z",
   "items": [
     {
       "id": "defender",
@@ -37,10 +37,10 @@
     {
       "id": "commit",
       "label": "Latest GitHub commit",
-      "detail": "Fix portfolio loading states with saved data and bounded refresh requests",
-      "timestamp": "2026-12-14T20:02:11.0000000+00:00",
+      "detail": "Add local English and Spanish portfolio language switcher",
+      "timestamp": "2026-12-14T20:07:40.0000000+00:00",
       "status": "info",
-      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/commit/842cdf361ff84bad113efb24b1ab55a550603197"
+      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/commit/b7abf19b2f7faf212386f04ba531c077d0cc4121"
     }
   ]
 }
