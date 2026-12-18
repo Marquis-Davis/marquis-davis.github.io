@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-18T20:04:42.9376564Z",
+  "generatedAtUtc": "2026-12-18T20:32:58.4913265Z",
   "items": [
     {
       "id": "defender",
@@ -37,10 +37,10 @@
     {
       "id": "commit",
       "label": "Latest GitHub commit",
-      "detail": "Refresh portfolio activity [skip ci]",
-      "timestamp": "2026-12-18T15:02:44Z",
+      "detail": "Add AI platform engineering concept map",
+      "timestamp": "2026-09-19T09:45:12.0000000+00:00",
       "status": "info",
-      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/commit/8413f94a3e9ca2804de82cdb2b84593ae64489ae"
+      "url": "https://github.com/Marquis-Davis/modern-endpoint-platform/commit/b07228313391f597a2543d98f7f24c2ccf914571"
     }
   ]
 }
