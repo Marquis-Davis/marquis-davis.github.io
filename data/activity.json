@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-28T06:43:03.7057114Z",
+  "generatedAtUtc": "2026-12-28T10:28:08.6776305Z",
   "items": [
     {
       "id": "defender",
@@ -13,9 +13,9 @@
       "id": "deployment",
       "label": "Portfolio deployment succeeded",
       "detail": "GitHub Pages • main",
-      "timestamp": "2026-12-27T22:51:13Z",
+      "timestamp": "2026-12-28T07:06:28Z",
       "status": "healthy",
-      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/actions/runs/52183802289"
+      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/actions/runs/52244799072"
     },
     {
       "id": "driver-bios",
@@ -37,10 +37,10 @@
     {
       "id": "commit",
       "label": "Latest GitHub commit",
-      "detail": "Add AI platform engineering concept map",
-      "timestamp": "2026-09-19T09:45:12.0000000+00:00",
+      "detail": "Refresh Microsoft Platform Radar [skip ci]",
+      "timestamp": "2026-12-28T07:05:20Z",
       "status": "info",
-      "url": "https://github.com/Marquis-Davis/modern-endpoint-platform/commit/b07228313391f597a2543d98f7f24c2ccf914571"
+      "url": "https://github.com/Marquis-Davis/marquis-davis.github.io/commit/26ef00dbf2552329647d00ed7ea67fd57986efe1"
     }
   ]
 }
